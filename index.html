@@ -568,20 +568,21 @@
       display: flex;
       align-items: center;
       gap: 12px;
-      padding: 11px 14px;
-      margin-bottom: 5px;
+      padding: 10px 14px;
+      margin-bottom: 4px;
       border-radius: 12px;
       color: var(--text-light);
       text-decoration: none;
       font-weight: 600;
-      font-size: 0.94rem;
+      font-size: 0.9rem;
       border: 1px solid transparent;
       transition: var(--transition-fast);
     }
 
-    .side-nav-item:hover {
-      background: rgba(212, 175, 55, 0.14);
-      border-color: rgba(212, 175, 55, 0.4);
+    .side-nav-item:hover,
+    .side-nav-item.active-side-link {
+      background: rgba(212, 175, 55, 0.16);
+      border-color: rgba(212, 175, 55, 0.45);
       color: var(--gold-bright);
     }
 
@@ -1035,27 +1036,34 @@
     <div class="offcanvas-header border-bottom border-warning border-opacity-25 pb-3">
       <div>
         <h5 class="offcanvas-title text-warning fw-bold" id="sideNavLabel">موكب النيزك لنقل العفش</h5>
-        <small class="text-light opacity-75">تجاري • حي النزهة • جدة</small>
+        <small class="text-light opacity-75">تجاري • حي النزهة • جدة (20 قسم)</small>
       </div>
       <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="إغلاق"></button>
     </div>
     <div class="offcanvas-body d-flex flex-column justify-content-between">
       <div>
-        <a href="#hero" class="side-nav-item" data-bs-dismiss="offcanvas"><i class="bi bi-house-door text-warning"></i> الرئيسية</a>
-        <a href="#about" class="side-nav-item" data-bs-dismiss="offcanvas"><i class="bi bi-award text-warning"></i> قصة موكب النيزك</a>
-        <a href="#services" class="side-nav-item" data-bs-dismiss="offcanvas"><i class="bi bi-grid-1x2 text-warning"></i> خدمات النقل الشاملة</a>
-        <a href="#packing" class="side-nav-item" data-bs-dismiss="offcanvas"><i class="bi bi-box-seam text-warning"></i> التغليف متعدد الطبقات</a>
-        <a href="#commercial" class="side-nav-item" data-bs-dismiss="offcanvas"><i class="bi bi-building text-warning"></i> النقل التجاري والشركات</a>
-        <a href="#intercity" class="side-nav-item" data-bs-dismiss="offcanvas"><i class="bi bi-signpost-split text-warning"></i> النقل بين مدن المملكة</a>
-        <a href="#storage" class="side-nav-item" data-bs-dismiss="offcanvas"><i class="bi bi-safe2 text-warning"></i> التخزين الآمن والمستودعات</a>
-        <a href="#fleet" class="side-nav-item" data-bs-dismiss="offcanvas"><i class="bi bi-truck text-warning"></i> أسطول الشاحنات المجهزة</a>
-        <a href="#gallery" class="side-nav-item" data-bs-dismiss="offcanvas"><i class="bi bi-images text-warning"></i> معرض الأعمال</a>
-        <a href="#comparison" class="side-nav-item" data-bs-dismiss="offcanvas"><i class="bi bi-bar-chart-steps text-warning"></i> لماذا نتفوق؟</a>
-        <a href="#tips" class="side-nav-item" data-bs-dismiss="offcanvas"><i class="bi bi-lightbulb text-warning"></i> نصائح ما قبل النقل</a>
-        <a href="#calculator" class="side-nav-item" data-bs-dismiss="offcanvas"><i class="bi bi-calculator text-warning"></i> حاسبة التكلفة الذكية</a>
-        <a href="#faq" class="side-nav-item" data-bs-dismiss="offcanvas"><i class="bi bi-question-circle text-warning"></i> الأسئلة الشائعة</a>
-        <a href="#contact" class="side-nav-item" data-bs-dismiss="offcanvas"><i class="bi bi-telephone text-warning"></i> الحجز والتواصل الفوري</a>
+        <a href="#hero" class="side-nav-item"><i class="bi bi-house-door text-warning"></i> 1. الرئيسية</a>
+        <a href="#stats" class="side-nav-item"><i class="bi bi-graph-up-arrow text-warning"></i> 2. أرقام وإنجازات الشركة</a>
+        <a href="#about" class="side-nav-item"><i class="bi bi-award text-warning"></i> 3. قصة موكب النيزك</a>
+        <a href="#services" class="side-nav-item"><i class="bi bi-grid-1x2 text-warning"></i> 4. خدمات النقل الشاملة</a>
+        <a href="#packing" class="side-nav-item"><i class="bi bi-box-seam text-warning"></i> 5. التغليف متعدد الطبقات</a>
+        <a href="#commercial" class="side-nav-item"><i class="bi bi-building text-warning"></i> 6. النقل التجاري والشركات</a>
+        <a href="#intercity" class="side-nav-item"><i class="bi bi-signpost-split text-warning"></i> 7. النقل بين مدن المملكة</a>
+        <a href="#fleet" class="side-nav-item"><i class="bi bi-truck text-warning"></i> 8. أسطول الشاحنات المجهزة</a>
+        <a href="#storage" class="side-nav-item"><i class="bi bi-safe2 text-warning"></i> 9. التخزين الآمن والمستودعات</a>
+        <a href="#vip-moving" class="side-nav-item"><i class="bi bi-gem text-warning"></i> 10. باقة كبار الشخصيات VIP</a>
+        <a href="#comparison" class="side-nav-item"><i class="bi bi-bar-chart-steps text-warning"></i> 11. المقارنة ومعايير الجودة</a>
+        <a href="#gallery" class="side-nav-item"><i class="bi bi-images text-warning"></i> 12. معرض الأعمال الموثقة</a>
+        <a href="#why-us" class="side-nav-item"><i class="bi bi-trophy text-warning"></i> 13. لماذا موكب النيزك؟</a>
+        <a href="#tips" class="side-nav-item"><i class="bi bi-lightbulb text-warning"></i> 14. نصائح ما قبل النقل</a>
+        <a href="#coverage" class="side-nav-item"><i class="bi bi-map text-warning"></i> 15. نطاق التغطية في جدة</a>
+        <a href="#calculator" class="side-nav-item"><i class="bi bi-calculator text-warning"></i> 16. حاسبة التكلفة الذكية</a>
+        <a href="#cta-banner" class="side-nav-item"><i class="bi bi-lightning-charge text-warning"></i> 17. عروض وخصومات النزهة</a>
+        <a href="#testimonials" class="side-nav-item"><i class="bi bi-chat-quote text-warning"></i> 18. آراء وتقييمات العملاء</a>
+        <a href="#faq" class="side-nav-item"><i class="bi bi-question-circle text-warning"></i> 19. الأسئلة الشائعة</a>
+        <a href="#contact" class="side-nav-item"><i class="bi bi-telephone text-warning"></i> 20. الحجز والتواصل الفوري</a>
       </div>
+
       <div class="p-3 rounded-4 border border-warning border-opacity-25 bg-black bg-opacity-25 mt-3">
         <div class="small text-warning fw-bold mb-2">أرقام الحجز المباشر 24 ساعة:</div>
         <a href="tel:0579766901" class="btn-shiny btn-gold w-100 mb-2 py-2"><i class="bi bi-telephone-fill"></i> 0579766901</a>
@@ -1978,6 +1986,55 @@
         if (window.scrollY > 40) navbar.classList.add('scrolled');
         else navbar.classList.remove('scrolled');
       }, { passive: true });
+
+      const sideNavEl = document.getElementById('sideNavOffcanvas');
+      const sideNavLinks = document.querySelectorAll('.side-nav-item');
+
+      if (sideNavEl && sideNavLinks.length) {
+        const sideNavInstance = bootstrap.Offcanvas.getOrCreateInstance(sideNavEl);
+
+        sideNavLinks.forEach(link => {
+          link.addEventListener('click', function (e) {
+            const targetId = this.getAttribute('href');
+            if (!targetId || !targetId.startsWith('#')) return;
+
+            const targetSection = document.querySelector(targetId);
+            if (!targetSection) return;
+
+            e.preventDefault();
+
+            sideNavLinks.forEach(item => item.classList.remove('active-side-link'));
+            this.classList.add('active-side-link');
+
+            sideNavInstance.hide();
+
+            setTimeout(() => {
+              const navHeight = navbar ? navbar.offsetHeight : 74;
+              const topPos = targetSection.getBoundingClientRect().top + window.scrollY - navHeight;
+              window.scrollTo({
+                top: topPos,
+                behavior: 'smooth'
+              });
+            }, 260);
+          });
+        });
+
+        const allSections = Array.from(document.querySelectorAll('main section[id]'));
+        window.addEventListener('scroll', () => {
+          const scrollPos = window.scrollY + 140;
+          let currentId = '';
+          allSections.forEach(sec => {
+            if (scrollPos >= sec.offsetTop) {
+              currentId = '#' + sec.id;
+            }
+          });
+          if (currentId) {
+            sideNavLinks.forEach(link => {
+              link.classList.toggle('active-side-link', link.getAttribute('href') === currentId);
+            });
+          }
+        }, { passive: true });
+      }
 
       const galleryImages = [
         'style/p (1).jpeg', 'style/p (2).jpeg', 'style/p (3).jpeg', 'style/p (4).jpeg',
